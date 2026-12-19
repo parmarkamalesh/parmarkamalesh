@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-- 💼 Full Stack Developer with 3+ years of experience
+- 💼 Full Stack Developer with 4+ years of experience
 - 🏢 Currently working at Bharat Self Drive Car Rental Pvt Ltd
 - 🌐 Specialized in React.js, Next.js, Node.js, Express.js, and MySQL
 - 🔐 Experienced in Authentication, RBAC, KYC Verification, Payment Gateway Integration, and REST APIs
